@@ -55,11 +55,13 @@
   "attempts": {},
   "outbox": [],
   "search": {
-    "cursor": 3,
-    "lastDeepScan": "2026-11-21T02:11:32.073Z"
+    "cursor": 11,
+    "lastDeepScan": "2026-11-21T02:11:32.073Z",
+    "task": "deep:\"秋乃\":",
+    "pageToken": "CJYBEAA"
   },
   "incidents": {},
-  "lastSearchSuccessAt": "2026-11-28T03:17:14.172Z",
+  "lastSearchSuccessAt": "2026-11-29T02:02:05.783Z",
   "lastAdditionSuccessAt": "2026-11-28T03:17:21.902Z",
   "lastDiscordSuccessAt": "2026-11-28T03:17:30.036Z"
 }
