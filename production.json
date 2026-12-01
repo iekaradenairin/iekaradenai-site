@@ -60,7 +60,12 @@
       "discoveredAt": "2026-12-01T09:55:23.945Z"
     }
   },
-  "attempts": {},
+  "attempts": {
+    "fV5xWqWeZtQ": {
+      "reason": "作者表記一致: iekaradenai_rin",
+      "at": "2026-12-01T09:55:27.617Z"
+    }
+  },
   "outbox": [],
   "search": {
     "cursor": 12,
