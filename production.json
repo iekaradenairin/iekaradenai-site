@@ -49,24 +49,25 @@
     "CYg52eoHyZU": {
       "firstSeenAt": "2026-11-28T03:17:21.902Z",
       "source": "automatic"
+    },
+    "fV5xWqWeZtQ": {
+      "firstSeenAt": "2026-12-01T09:55:27.617Z",
+      "source": "automatic"
     }
   },
-  "pending": {
-    "fV5xWqWeZtQ": {
-      "id": "fV5xWqWeZtQ",
+  "pending": {},
+  "attempts": {},
+  "outbox": [
+    {
+      "id": "added-fV5xWqWeZtQ",
+      "type": "added",
+      "videoId": "fV5xWqWeZtQ",
       "title": "青く終景 / 彩廻 - SAIKAI - 【#FEATコンテスト2026参加曲 】",
       "channelTitle": "ささみん",
       "reason": "作者表記一致: iekaradenai_rin",
-      "discoveredAt": "2026-12-01T09:55:23.945Z"
-    }
-  },
-  "attempts": {
-    "fV5xWqWeZtQ": {
-      "reason": "作者表記一致: iekaradenai_rin",
       "at": "2026-12-01T09:55:27.617Z"
     }
-  },
-  "outbox": [],
+  ],
   "search": {
     "cursor": 12,
     "lastDeepScan": "2026-11-30T02:42:21.602Z",
