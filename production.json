@@ -64,7 +64,12 @@
       "discoveredAt": "2026-12-13T09:06:02.434Z"
     }
   },
-  "attempts": {},
+  "attempts": {
+    "Msbn2eCIQdk": {
+      "reason": "原曲URL一致: 0sPxCqFvrIg",
+      "at": "2026-12-13T09:06:05.475Z"
+    }
+  },
   "outbox": [],
   "search": {
     "cursor": 12,
