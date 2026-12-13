@@ -61,17 +61,7 @@
   },
   "pending": {},
   "attempts": {},
-  "outbox": [
-    {
-      "id": "added-Msbn2eCIQdk",
-      "type": "added",
-      "videoId": "Msbn2eCIQdk",
-      "title": "[あの空の青 / 倫 feat. 花隈千冬]を歌わせていただきました by リン酢",
-      "channelTitle": "リン酢",
-      "reason": "原曲URL一致: 0sPxCqFvrIg",
-      "at": "2026-12-13T09:06:05.475Z"
-    }
-  ],
+  "outbox": [],
   "search": {
     "cursor": 12,
     "lastDeepScan": "2026-12-08T07:05:40.330Z",
@@ -80,5 +70,5 @@
   "incidents": {},
   "lastSearchSuccessAt": "2026-12-13T09:06:02.434Z",
   "lastAdditionSuccessAt": "2026-12-13T09:06:05.475Z",
-  "lastDiscordSuccessAt": "2026-12-01T09:55:32.234Z"
+  "lastDiscordSuccessAt": "2026-12-13T09:06:11.130Z"
 }
