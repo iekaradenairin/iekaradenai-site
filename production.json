@@ -63,12 +63,11 @@
   "attempts": {},
   "outbox": [],
   "search": {
-    "cursor": 12,
-    "lastDeepScan": "2026-12-25T01:17:36.088Z",
-    "windowAfter": "2026-11-25T01:51:49.908Z"
+    "cursor": 0,
+    "lastDeepScan": "2026-12-25T01:17:36.088Z"
   },
   "incidents": {},
-  "lastSearchSuccessAt": "2026-12-30T01:51:49.908Z",
+  "lastSearchSuccessAt": "2026-12-31T01:41:33.414Z",
   "lastAdditionSuccessAt": "2026-12-30T01:51:53.699Z",
   "lastDiscordSuccessAt": "2026-12-13T09:06:11.130Z"
 }
